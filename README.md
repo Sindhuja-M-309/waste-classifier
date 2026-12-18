@@ -109,3 +109,6 @@ The full dataset has roughly 5,850 images, and paper is the largest class.
 ## Author
 
 Developed by **Sindhuja M**, B.Tech Artificial Intelligence & Data Science, Rajalakshmi Institute of Technology. Inspired by the need for sustainable waste management during the 1M1B internship.
+
+https://public.tableau.com/authoring/wasteclassifier/Dashboard1#1
+
