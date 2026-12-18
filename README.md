@@ -78,20 +78,25 @@ For the lightweight TensorFlow Lite model:
 python tflite_infer.py
 ```
 
-
 ## Results
+
+Evaluated on a held-out validation split (20% of the images, never used for training).
 
 | Metric | Value |
 |--------|-------|
-| Test accuracy | `94 %` |
-| Number of classes | `5` |
-| Training images per Class | `1000` |
+| Test accuracy | '94%' |
+| Validation accuracy | 91.9% |
+| Validation images | 1,170 |
+| Number of classes | 5 |
 
+Validation images per class: glass 200, metal 164, organic 188, paper 406, plastic 212.
+The full dataset has roughly 5,850 images, and paper is the largest class.
 
 ## Limitations
 
+- The dataset is uneven: paper has about twice as many images as most other classes.
 - Accuracy depends on lighting, background and image quality.
-- The model only recognises the classes it was trained on. Items outside those classes may be misclassified.
+- The model only recognises the five trained classes; other items may be misclassified.
 - This version identifies waste type only. It does not sort waste physically.
 
 ## Future work
